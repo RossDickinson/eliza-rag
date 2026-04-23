@@ -1,0 +1,96 @@
+AI-native by design. Built to scale AI impact.
+AI isn't a layer at Eliza, it's the foundation to run our business, fuel our platform, and accelerate every client engagement.
+
+That translates into:
+
+‍
+
+Platform-first approach
+Everything we deliver connects back into a central environment: your prompts, GPTs, workflows, models, and policies aren’t scattered, they’re codified, repeatable, and continuously improved.
+
+Three building blocks
+Fusion empowers your people with ChatGPT. Flow redesigns your cross-team workflows with human in the loop. Forge builds the applied AI systems, agents, and integrations that bring it all to life.
+
+Build with the best
+We sit inside your workflows, co-building and operationalizing AI until it becomes part of how work gets done.
+
+Focused partnership
+As an OpenAI-centric AI consulting firm, we move at the pace of the ecosystem and go deeper where others spread thin.
+
+‍
+
+The Eliza effect: bringing you solutions that scale faster, embed deeper, and deliver lasting ROI.
+
+Discover the Eliza effect
+→
+Our Services
+Fusion
+Unlock ChatGPT adoption. Scale impact.
+
+ChatGPT isn’t just a tool – it’s the new way of working. Most companies stall at shallow usage, missing ROI. Fusion is our ChatGPT training and enablement program for enterprises. We design governance, run role-based trainings and workshops, and build role-based GPTs inside ChatGPT Enterprise so daily usage turns into measurable productivity gains.
+
+ChatGPT Governance & security posture for safe rollout
+Role-based training + AI champions network
+Use case discovery workshops and build Sessions
+Continuous enablement with ROI snapshot reporting
+Explore
+→
+Flow
+AI-powered workflows for your core processes
+
+Flow is our program for untangling the messy, cross-functional work that lives in emails, tickets, and spreadsheets. We map your key processes, layer AI into the steps that slow you down, and stand up end-to-end workflows that are faster, more consistent, and easier to improve.
+
+Workflow discovery & mapping
+AI-powered triage, summarization, and drafting steps
+Orchestration across ChatGPT and existing systems
+Metrics to track cycle time, throughput, and SLAs
+Explore
+→
+Forge
+Build custom AI solutions for your hardest problems.
+
+Some challenges can’t be solved with out-of-the-box GPTs. Forge co-creates applied AI solutions, intelligent agents, and system integrations tailored to your business - deployed fast, securely, and at scale.
+
+OpenAI API integrations and applied AI apps
+RAG systems on your internal data
+MCP servers and connectors to your tools and data
+Single and multi-agent design and implementation
+Explore
+→
+AI Agent Library
+Explore AI agents solving real business problems
+Browse Eliza’s growing library of AI agents built to show what’s possible with OpenAI in the enterprise. Explore how intelligent agents can streamline work, accelerate execution, and unlock new value across every team.
+
+Browse Eliza’s AI Agent Library
+→
+
+
+Our Approach
+Built to deliver what’s next
+AI isn’t a future concept—it’s a current imperative. But reaching its full potential takes more than vision. It takes a partner who can translate strategy into action, and ambition into operational systems that scale.
+
+That’s where we come in.
+
+At Eliza, we bring a modern model built for speed, depth, and real-world impact. Our pod-based delivery teams combine AI architects, engineers, data scientists, and business process experts to move fast and build right—with your teams alongside us every step of the way.
+
+Browse All Openings
+→
+Ready to shape your AI agenda?
+Let’s talk about how we can turn your vision into action - using OpenAI to transform operations, enhance productivity, and accelerate innovation.
+
+Contact Us
+It's time to turn AI potential into real-world impact
+Services
+Services Overview
+Fusion
+Forge
+Company
+Careers
+Our Approach
+About Us
+Contact
+Follow Us
+LinkedIn
+Youtube
+
+© 2026 Eliza Solutions Corp. All rights reserved. Privacy Policy
