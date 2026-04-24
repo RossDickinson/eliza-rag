@@ -1,0 +1,4 @@
+anthropic>=0.96.0
+python-dotenv>=1.2.2
+fastembed>=0.4.2
+numpy>=1.26
